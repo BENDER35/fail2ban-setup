@@ -1,0 +1,54 @@
+# fail2ban-setup
+
+[Español](README.md) · [English](README_EN.md) · [Bable/Asturianu](README_AST.md) · [Guía ES](GUIA_DIDACTICA.md) · [Guía EN](GUIA_DIDACTICA_EN.md) · [Guía AST](GUIA_DIDACTICA_AST.md)
+
+> Documentación en castellán, inglés y bable/asturianu.
+
+## Descripción
+
+Instalador y configurador interactivo de fail2ban pa GNU/Linux, con documentación didáctica en español, inglés y bable/asturiano, espejo automáticu bidireccional entre GitHub y GitLab y releases distribuidas en ZIP.
+
+## Ficheros principales
+
+- `install_fail2ban.sh`
+- `tests/smoke.sh`
+
+
+## Requisitos
+
+- Git y un terminal con Bash (Linux, macOS o WSL).
+- Python 3 o PowerShell, según el script.
+- Permisos d’execución: `chmod +x *.sh`.
+
+## Instalación
+
+```bash
+git clone https://github.com/BENDER35/fail2ban-setup.git
+cd fail2ban-setup
+chmod +x *.sh scripts/*.sh 2>/dev/null || true
+```
+
+## Usu
+
+```bash
+git clone https://github.com/BENDER35/fail2ban-setup.git
+cd fail2ban-setup
+chmod +x install_fail2ban.sh
+sudo ./install_fail2ban.sh
+./install_fail2ban.sh --dry-run
+```
+
+Usa siempres `--help` pa ver les opciones reales.
+
+## Espeyu automáticu
+
+Sincronización bidireccional GitHub ↔ GitLab con GitHub Actions y GitLab CI. Los tokens guárden(se) como secretos (`GITLAB_TOKEN` en GitHub, `GH_TOKEN` en GitLab).
+
+- GitHub: `BENDER35/fail2ban-setup`
+- GitLab: `BENDER_5000/fail2ban-setup`
+
+Pa forzar una sincronización manual, executa `scripts/mirror-to-gitlab.sh` o `scripts/mirror-to-github.sh`.
+
+## Llicencia
+
+Mira el ficheru `LICENSE` del repositoriu.
