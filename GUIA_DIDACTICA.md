@@ -63,3 +63,9 @@ sudo ./install_fail2ban.sh
 - **dry-run**: simulación que no modifica nada.
 
 Para más contexto: Instalador y configurador interactivo de fail2ban para GNU/Linux, con documentación didáctica en español, inglés y bable/asturiano, espejo automático bidireccional entre GitHub y GitLab y releases distribuidas en ZIP..
+
+## Apéndice: Windows
+
+1. Instala WSL2 con `wsl --install` y trabaja desde la distro Ubuntu.
+2. Para sincronizar espejos desde PowerShell, define `GITLAB_TOKEN` o `GH_TOKEN` y ejecuta el `.ps1` correspondiente en `scripts/`.
+3. Comprueba el resultado con `git status` y con `git ls-remote` en ambas plataformas.
