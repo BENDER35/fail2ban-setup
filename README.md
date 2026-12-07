@@ -1,4 +1,9 @@
-# fail2ban-setup
+# Mirror Status
+- GitHub: https://github.com/BENDER35/sc_puer_ssh
+- GitLab: https://gitlab.com/BENDER_5000/sc_puer_ssh
+
+This project is mirrored between GitHub and GitLab for backup and accessibility.
+
 
 Instalador y configurador interactivo de **fail2ban** para GNU/Linux, con documentación didáctica en **español**, **inglés** y **bable/asturiano**, espejo automático bidireccional entre GitHub y GitLab y releases distribuidas en ZIP.
 
