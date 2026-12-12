@@ -134,3 +134,20 @@ $env:GH_TOKEN = "tu-token-de-github"
 ```
 
 Los repositorios de destino ya vienen configurados en `mirror.json`; también puedes indicarlos con `--repo=owner/name.git`.
+
+<!-- PLATAFORMAS:INICIO -->
+## Plataformas: Windows · Android (APK) · Termux y espejo GitHub <-> GitLab
+
+| Plataforma | Versión en este repo | Uso |
+|---|---|---|
+| Linux | Programa principal del repo (`install_fail2ban.sh`) | Ejecuta el programa como indica el README principal |
+| Windows | `windows/fail2ban-setup.cmd` / `windows/fail2ban-setup.ps1` | `powershell -ExecutionPolicy Bypass -File windows\fail2ban-setup.ps1 --list` · `windows\fail2ban-setup.cmd` |
+| Android (APK) | `android/fail2ban-setup.apk` (WebView + puente a Termux) | Instala el APK y pulsa «Ejecutar en Termux» (requiere Termux de F-Droid) |
+| Termux | `termux/fail2ban-setup.sh` | `bash termux/fail2ban-setup.sh --install` · `bash termux/fail2ban-setup.sh --list` · `bash termux/fail2ban-setup.sh --run 1` |
+
+- **Espejo bidireccional automático:** GitHub: https://github.com/BENDER35/fail2ban-setup · GitLab: https://gitlab.com/BENDER_5000/fail2ban-setup
+- GitLab → GitHub: *push mirror* nativo de GitLab (Settings → Repository → Mirroring) + respaldo `mirror-pull-gitlab.yml`.
+- GitHub → GitLab: workflow `mirror-to-gitlab.yml` + `scripts/mirror.sh --to gitlab` (sin `--force`; si diverge, avisa).
+- Verificar sin escribir: `bash scripts/mirror.sh --to gitlab --verify` y `bash scripts/mirror.sh --to github --verify`.
+- Detalle completo y comandos de compilación: [`PLATAFORMAS.md`](PLATAFORMAS.md).
+<!-- PLATAFORMAS:FIN -->
